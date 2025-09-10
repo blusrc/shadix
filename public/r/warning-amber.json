@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "amber",
+  "type": "registry:theme",
+  "cssVars": {
+    "light": {
+      "warning": "oklch(0.831 0.17 80.9)",
+      "warning-foreground": "oklch(1 0 0.0)"
+    },
+    "dark": {
+      "warning": "oklch(0.902 0.21 97.0)",
+      "warning-foreground": "oklch(1 0 0.0)"
+    }
+  }
+}

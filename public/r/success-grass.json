@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "grass",
+  "type": "registry:theme",
+  "cssVars": {
+    "light": {
+      "success": "oklch(0.614 0.14 147.3)",
+      "success-foreground": "oklch(1 0 0.0)"
+    },
+    "dark": {
+      "success": "oklch(0.690 0.15 147.6)",
+      "success-foreground": "oklch(1 0 0.0)"
+    }
+  }
+}

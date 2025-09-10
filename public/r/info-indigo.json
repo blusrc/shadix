@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "indigo",
+  "type": "registry:theme",
+  "cssVars": {
+    "light": {
+      "info": "oklch(0.511 0.19 266.5)",
+      "info-foreground": "oklch(1 0 0.0)"
+    },
+    "dark": {
+      "info": "oklch(0.590 0.18 269.2)",
+      "info-foreground": "oklch(1 0 0.0)"
+    }
+  }
+}

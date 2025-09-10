@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "mint",
+  "type": "registry:theme",
+  "cssVars": {
+    "light": {
+      "success": "oklch(0.841 0.10 177.8)",
+      "success-foreground": "oklch(1 0 0.0)"
+    },
+    "dark": {
+      "success": "oklch(0.916 0.08 179.4)",
+      "success-foreground": "oklch(1 0 0.0)"
+    }
+  }
+}

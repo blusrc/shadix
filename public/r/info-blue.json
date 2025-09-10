@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "blue",
+  "type": "registry:theme",
+  "cssVars": {
+    "light": {
+      "info": "oklch(0.621 0.18 251.9)",
+      "info-foreground": "oklch(1 0 0.0)"
+    },
+    "dark": {
+      "info": "oklch(0.689 0.17 251.5)",
+      "info-foreground": "oklch(1 0 0.0)"
+    }
+  }
+}

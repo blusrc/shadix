@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "crimson",
+  "type": "registry:theme",
+  "cssVars": {
+    "light": {
+      "destructive": "oklch(0.608 0.21 2.4)",
+      "destructive-foreground": "oklch(1 0 0.0)"
+    },
+    "dark": {
+      "destructive": "oklch(0.664 0.20 2.0)",
+      "destructive-foreground": "oklch(1 0 0.0)"
+    }
+  }
+}
